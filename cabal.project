@@ -1,0 +1,9 @@
+packages: .
+
+tests: True
+
+-- derive-storable-plugin has not released bounds for recent GHC API packages,
+-- but the package remains buildable with them.
+allow-newer:
+  derive-storable-plugin:ghc,
+  derive-storable-plugin:ghci

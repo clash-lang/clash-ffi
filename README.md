@@ -1,11 +1,23 @@
 # `clash-ffi` - Clash FFI with Simulator Tools
 
+> [!WARNING]
+> This project is archived, no longer maintained, and should no longer be used.
+> It remains available only to preserve its source and history after being
+> split out of the `clash-lang/clash-compiler` repository.
+
   * See the LICENSE file for license and copyright details
 
 # Clash FFI
 
 This package provides FFI support for interfacing with simulation tools over
 a standard interface (e.g. VPI / VHPI / FLI). Currently only VPI is supported.
+
+Build the library and tests with:
+
+```bash
+cabal build all
+cabal test all
+```
 
 All interaction with a simulator follows the same general process:
 
@@ -79,8 +91,9 @@ All interaction with a simulator follows the same general process:
   * The `example` folder contains a minimalistic project utilizing
     `clash-ffi`. Check the `run-iverilog.sh` script in the folder for
     a quick overview of how to use `clash-ffi`. The script may be
-    executed within the `examples` folder. If it does not work for you
-    out-of-the-box, feel free to adapted it according to your local
+    executed within the `example` folder. It expects the `clash` executable
+    and simulator tools to be available on `PATH`. If it does not work for you
+    out-of-the-box, feel free to adapt it according to your local
     setup.
 
 ## Supported API Functions

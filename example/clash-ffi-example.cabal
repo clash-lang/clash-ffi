@@ -3,7 +3,7 @@ name:               clash-ffi-example
 version:            0.1.0.0
 synopsis:           Example Clash-FFI project
 description:        Example Clash-FFI project
-bug-reports:        https://github.com/clash-lang/clash-compiler/issues
+bug-reports:        https://github.com/clash-lang/clash-ffi/issues
 license:            BSD-2-Clause
 license-file:       LICENSE
 author:             QBayLogic B.V.

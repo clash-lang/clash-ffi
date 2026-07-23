@@ -14,16 +14,15 @@
 # Cabal
 # https://www.haskell.org/cabal
 CABAL=cabal
-# Clash
-# https://github.com/clash-lang/clash-compiler
-CLASH="${CABAL} run clash --"
+# Clash (install `clash-ghc` separately)
+# https://clash-lang.org/install/
+CLASH=clash
 # ModelSim / QuestaSim binaries
 VLIB=vlib
 VLOG=vlog
 VSIM=vsim
-# Clash examples folder
-# https://github.com/clash-lang/clash-compiler/tree/master/examples
-EXAMPLES=../../examples
+# Clash example included in this repository
+EXAMPLES=.
 
 ###############################
 

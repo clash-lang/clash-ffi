@@ -1,4 +1,4 @@
-packages: . .. ../../clash-ghc ../../clash-lib ../../clash-prelude
+packages: . ..
 
 write-ghc-environment-files: always
 

@@ -1,4 +1,11 @@
 lib/
+dist-newstyle/
+.ghc.environment.*
+verilog/
+*.o
+*.hi
+*.dyn_o
+*.dyn_hi
 *.v
 *.vvp
 *.vpl
